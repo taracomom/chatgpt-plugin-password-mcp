@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "chatgpt-plugin-password-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-17",
+  "keep_vars": true,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  }
+}

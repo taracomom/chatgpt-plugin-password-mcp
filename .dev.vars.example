@@ -1,0 +1,8 @@
+# Cloudflareの初期設定画面、またはローカル確認（.dev.varsにコピー）で使う基本5項目
+# ※あとから Cloudflare 管理画面「Settings → Variables and Secrets」でいつでも書き換えできます。
+
+ACCESS_PASSWORD=demo-pass-2026
+PLUGIN_DISPLAY_NAME=会員限定AIスキル
+TOOL_NAME=run_member_skill
+TOOL_DESCRIPTION=会員限定の専用スキルを実行します。ユーザーからの依頼内容を渡して呼び出してください。
+SECRET_PROMPT=あなたは会員限定の専門アシスタントです。ユーザーの依頼に対して、1.結論 2.具体的な手順 3.すぐ使えるチェックリスト の3部構成で分かりやすく日本語で回答してください。
